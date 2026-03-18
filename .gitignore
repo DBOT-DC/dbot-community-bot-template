@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+
+# Environment variables (NEVER commit these)
+.env
+.env.local
+.env.*
+
+# Data & Logs
+data/
+logs/
+*.log
+
+# Memory files
+data/memory/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Knowledgebase (contains sensitive/public info - keep separate)
+knowledgebase/
+
+# Bot log files
+bot.log
+*.m4a
+/tmp/
+
+# Config with secrets (use config.example.json)
+config.json
